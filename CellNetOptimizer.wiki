@@ -1,3 +1,0 @@
-#summary (CNO or CellNOpt) is an R and matlab toolbox for creating logic-based models of signal transduction networks, and training them agains high-throughput biochemical data.
-
-More information here: http://www.cellnopt.org/
