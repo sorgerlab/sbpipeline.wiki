@@ -4,9 +4,9 @@ SB-Pipeline is a multi-faceted software platform that pulls together all of the 
 
 SBPipeline comprises a number of toolboxes to store and handle data and models in systems biology:
 
-DataRail is an open source MATLAB toolbox for managing, transforming, visualizing, and modeling data, in particular the high-throughput data encountered in Systems Biology.
+[[DataRail]] is an open source MATLAB toolbox for managing, transforming, visualizing, and modeling data, in particular the high-throughput data encountered in Systems Biology.
 
-CellNetOptimizer is a MATLAB toolbox for creating logic-based models of signal transduction networks, and training them agains high-throughput biochemical data.
+[[CellNetOptimizer]] is a MATLAB toolbox for creating logic-based models of signal transduction networks, and training them agains high-throughput biochemical data.
 
-SbWiki is a wiki-based system which utilizes Semantic Web technologies and a lightweight data entry and cataloging framework to support collaborative management of unstructured and semi-structured Systems Biology data.
+[[SbWiki]] is a wiki-based system which utilizes Semantic Web technologies and a lightweight data entry and cataloging framework to support collaborative management of unstructured and semi-structured Systems Biology data.
 
